@@ -4,9 +4,17 @@
 }
 
 body {
-    background-color: black;
+    margin: 0;
+    background-color: #f4f4f9;
+    color: #333;
 }
 
 .imagen {
     justify-content: center;
 }
+
+.menu {
+    background-color: #3516a7;
+    position: sticky;
+}
+
